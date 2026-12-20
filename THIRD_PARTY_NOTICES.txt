@@ -1,0 +1,45 @@
+回测侦探 / BacktestDetective - Third-Party Notices
+Version: v1.4.1 (2026-12-20)
+
+本软件包含以下主要第三方组件。完整许可证文本随安装目录 licenses/ 文件夹提供。各组件版权归其各自作者所有。
+
+1. PySide6 / Qt for Python and shiboken6
+   License: LGPL v3 (also GPL v2 / GPL v3; used here under LGPL v3)
+   Copyright: The Qt Company and contributors.
+   Source: https://code.qt.io/cgit/pyside/pyside-setup.git/
+           https://download.qt.io/official_releases/qt/
+
+2. Qt 6 runtime libraries
+   License: LGPL v3 (Qt open-source edition)
+   Copyright: The Qt Company and contributors.
+   Source: https://download.qt.io/official_releases/qt/
+
+3. pyqtgraph
+   License: MIT
+   Copyright: pyqtgraph contributors (see licenses/third_party/pyqtgraph/LICENSE.txt).
+
+4. NumPy
+   License: BSD-3-Clause (see licenses/third_party/numpy/).
+
+5. pandas
+   License: BSD-3-Clause (see licenses/third_party/pandas/).
+
+6. requests
+   License: Apache-2.0 (see licenses/third_party/requests/).
+
+7. akshare
+   License: MIT (see licenses/third_party/akshare/).
+
+8. Additional Python dependencies
+   Including urllib3, certifi, idna, charset-normalizer, six, python-dateutil, tzdata,
+   tqdm, lxml, openpyxl, et_xmlfile, beautifulsoup4, soupsieve, html5lib, webencodings,
+   jsonpath, jsonpointer, xlrd, websockets and others. Their license files are included
+   under licenses/third_party/ where available; others are provided under their
+   respective open-source licenses and metadata.
+
+9. PyInstaller bootloader (build tool)
+   PyInstaller is licensed under GPL v2 with a special exception for bootloaders
+   that allows distribution of frozen applications under other licenses.
+   See https://pyinstaller.org/en/stable/license.html.
+
+本清单不是对任何特定组件许可证的完整解释。若本清单与 licenses/ 中的许可证文本存在冲突，以相应许可证文本为准。本软件按 LGPL v3 动态链接 PySide6/Qt 组件，您可按 LGPL 的要求替换相应库文件。
