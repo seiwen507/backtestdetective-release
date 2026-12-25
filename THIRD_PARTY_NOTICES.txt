@@ -1,7 +1,7 @@
 回测侦探 / BacktestDetective - Third-Party Notices
-Version: v1.4.1 (2026-12-20)
+Version: v2.0.0 (2026-12-20)
 
-本软件包含以下主要第三方组件。完整许可证文本随安装目录 licenses/ 文件夹提供。各组件版权归其各自作者所有。
+本项目原始源码采用 OSI 认证的 MIT License（见 LICENSE），并附非商业使用免责声明（NON_COMMERCIAL_DISCLAIMER.md）。本软件包含以下主要第三方组件。完整许可证文本随安装目录 licenses/ 文件夹提供。各组件版权归其各自作者所有。
 
 1. PySide6 / Qt for Python and shiboken6
    License: LGPL v3 (also GPL v2 / GPL v3; used here under LGPL v3)
@@ -37,9 +37,27 @@ Version: v1.4.1 (2026-12-20)
    under licenses/third_party/ where available; others are provided under their
    respective open-source licenses and metadata.
 
-9. PyInstaller bootloader (build tool)
-   PyInstaller is licensed under GPL v2 with a special exception for bootloaders
-   that allows distribution of frozen applications under other licenses.
-   See https://pyinstaller.org/en/stable/license.html.
+9. cryptography 51.0.1
+   License: Apache-2.0 OR BSD-3-Clause (see licenses/third_party/cryptography/).
+   Copyright: The Python Cryptographic Authority and contributors.
+   Source: https://github.com/pyca/cryptography
+   Note: cryptography binary wheels may bundle OpenSSL and other Rust/OpenSSL components;
+   OpenSSL's license is included at licenses/third_party/cryptography/OPENSSL_LICENSE.txt.
+   The included LICENSE, LICENSE.APACHE and LICENSE.BSD are provided for cryptography.
+
+10. cffi 2.1.1
+    License: MIT (see licenses/third_party/cffi/LICENSE).
+    Copyright: Armin Rigo, Maciej Fijalkowski and contributors.
+    Source: https://github.com/python-cffi/cffi
+
+11. pycparser 3.12
+    License: BSD-3-Clause (see licenses/third_party/pycparser/LICENSE).
+    Copyright: Eli Bendersky and contributors.
+    Source: https://github.com/eliben/pycparser
+
+12. PyInstaller bootloader (build tool)
+    PyInstaller is licensed under GPL v2 with a special exception for bootloaders
+    that allows distribution of frozen applications under other licenses.
+    See https://pyinstaller.org/en/stable/license.html.
 
 本清单不是对任何特定组件许可证的完整解释。若本清单与 licenses/ 中的许可证文本存在冲突，以相应许可证文本为准。本软件按 LGPL v3 动态链接 PySide6/Qt 组件，您可按 LGPL 的要求替换相应库文件。

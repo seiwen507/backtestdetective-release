@@ -23,7 +23,7 @@
 - 新增安装向导弹窗 EULA、应用内“关于 / 许可”页面、第三方组件许可清单与 LGPL/GPL 全文。
 - 界面框架由 PyQt6 改为 **PySide6（LGPLv3）**，避免 GPL 的 PyQt6 与商业闭源分发冲突；不应把 PyQt6 再带回公开构建。
 
-## 已知限制（购买前请阅读）
+## 已知限制（使用前请阅读）
 
 - 仅近两年 A股/场内 ETF 日线、前复权；不建模涨跌停、停牌、ST、新股涨跌幅限制与流动性。
 - 没有实盘/自动下单/券商接口；没有 AI/新闻/概率预测、持仓与手动交易、真实回测、因子审校或报告导出。
@@ -31,10 +31,19 @@
 - 安装包未购买 Windows 代码签名证书，SmartScreen 可能显示“未知发布者”；请核对 SHA256SUMS.txt。
 - 本软件是研究与教育工具，不构成投资建议；不承诺任何回报。
 
+## 2026-12-25 许可与合规更新（不改变安装包二进制）
+
+- 新增 OSI 认证的 **MIT LICENSE** 与 **NON_COMMERCIAL_DISCLAIMER.md**（非商业/教育定位、16 岁前交易链路硬阻断；不改变 MIT 授予的权利）。
+- EULA / RISK / README / QUICKSTART 更新为去商业化文本：移除旧付费/退款/卖家联系方式口径；当前为免费学习版，无购买、收款或订阅入口。
+- 公开面文档进行 PII 脱敏与自动扫描门禁；旧个人联系方式不再出现在公开页面/发布附件中。
+- **注意**：v1.4.1 安装包 exe 内嵌的许可对话框仍为 2026-12-20 历史文本（本次未重建旧版 exe，以保持基线冻结）；外部 EULA/LICENSE 以本发布附件为准，后续 v2 安装包将内置新文本。
+- 本次更新未改动已冻结的 `v1.4.1` 标签源码/可执行文件，仅更新发布说明与法律文本附件。
+
 ## 文件
 
 - BacktestDetective_Setup_v1.4.1.exe
-- README.md / QUICKSTART.md / RISK.md / EULA.md
+- README.md / QUICKSTART.md / RISK.md / EULA.md / EULA.txt
+- LICENSE / NON_COMMERCIAL_DISCLAIMER.md
 - THIRD_PARTY_NOTICES.txt、licenses/
 - SHA256SUMS.txt
 
